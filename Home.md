@@ -3,6 +3,6 @@
 ## Contents
 
 * **Context**
-* [**OwnSpace documentation**](https://jtphe.ddns.net/ownspace/docs/)
+* [**OwnSpace documentation**](https://jtphe.ddns.net/ownspace/rn/docs/)
 * [**Document projects**](https://jtphe.ddns.net/nextcloud/index.php/s/DDYdTJfqNgKFwyY) 
 * **Technology intelligence**
