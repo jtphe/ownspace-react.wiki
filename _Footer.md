@@ -1,7 +1,7 @@
 ***
-**Made by** [Jean-Thavorak Phe](http://phe.company)
+**Made by** [Jean-Thavorak Phe](https://jtphe.ddns.net)
 
-**Contact** : jean@phe.company
+**Contact** : jean.phe.fr@gmail.com
 
 
 
